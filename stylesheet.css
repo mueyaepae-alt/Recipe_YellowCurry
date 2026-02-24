@@ -1,0 +1,113 @@
+html {
+    box-sizing: border-box;
+   }
+   
+   *, *:before, *:after {
+    box-sizing: inherit;
+   }
+   
+   /***************
+   utilities
+   ****************/
+   .sr-only {
+   position: absolute;
+   width: 1px;
+   height: 1px;
+   padding: 0;
+   margin: -1px;
+   overflow: hidden;
+   clip: rect(0, 0, 0, 0);
+   border: 0;
+   }
+/* The whole page */
+.title-block{
+    color: rgb(218, 131, 37);font-size: 100px;
+}
+.container {
+    width: 800px;
+    margin: 35px auto;
+    /* centers content */
+    border-top: 50px solid rgb(229, 138, 11);
+    border-bottom: 50px solid rgb(229, 138, 11);
+    padding: 50px;
+    background-color: rgb(255, 247, 232);
+}
+.top-right{
+    float: right;margin-top: -300px;color:rgb(229, 138, 11);font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: right;border-bottom: solid 2px rgb(218, 131, 37);padding-bottom: 1.75rem;
+}
+body{
+    background-color: beige;
+    background: url(../images/theone.jpg) center fixed;      /* <!-- image founded on google wall paper --> */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* The whole page */
+
+/* photos */
+img {       
+    display: block;
+    width: 100%;
+}
+.right-image{
+    float:right;
+    width: 30%;margin-top:.175rem;margin-right: .5rem;
+}
+
+/* heading */
+h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 30px; font-stretch: expanded;color: rgb(229, 138, 11);
+}
+
+
+/* Paragraph styling */
+p {
+    font-size: 15px;
+    padding-right: .5em;
+    text-align: justify;
+    line-height: 1.75rem;
+    font-family:Arial, sans-serif;
+}
+
+/* Button styling */
+a:link, a:visited{
+    color: rgb(243, 243, 243);
+    text-decoration: none; font-weight: bolder;background-color: rgb(233, 144, 11);padding: 10px;border-radius: 30px;
+   }
+a:active,a:hover{
+        color:rgb(255, 248, 248);background-color: brown;
+   }
+a:focus{       
+    color:brown;
+ }
+ /* table styling */
+ table,th,td{
+border:1.4px solid rgb(233, 144,11); border-collapse: collapse;width:100%;padding-bottom: .175rem;font-family: Arial, Helvetica, sans-serif;
+ color:rgb(62, 62, 62);}
+ th,td{
+    padding: 5px;text-align: justify;font-size: small;
+ }
+ th{
+    text-align: left;
+ }
+ .column-text p{
+    width: 100%;text-align: left;color: rgb(65, 65, 65);text-align: justify;
+ }
+  /* table styling */
+ 
+  /* list */
+ ol{
+    list-style: none;text-align:left;font-weight: bold;font-size: 15px;
+ }
+ li{
+    font-size: 15px;font-family: Arial, Helvetica, sans-serif;color:rgb(29, 29, 29);
+ }
+ .steps{
+    width:100%;text-align: left;display: block;
+ }
+ /* list */
+ 
+ 
+ 
+ 
